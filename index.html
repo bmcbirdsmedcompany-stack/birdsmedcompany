@@ -56,8 +56,7 @@
     .hl-top .emb { width: .78em; height: .92em; flex: none; margin-right: .06em; }
     .hl-b { font-weight: 800; letter-spacing: .01em; }
     .hl-m { font-weight: 200; letter-spacing: .03em; margin-left: .16em; position: relative; }
-    .hl-d { position: relative; display: inline-block; }
-    .hl-d i { font-style: normal; font-weight: 400; color: var(--gold); position: absolute; left: 44%; top: 47%; transform: translate(-50%, -50%); font-size: .46em; line-height: 1; }
+    .hl-d { width: .62em; height: .72em; vertical-align: baseline; margin-left: .04em; overflow: visible; }
     .hl-c { display: flex; justify-content: space-between; font-weight: 300; font-size: clamp(1.05rem, 4.5vw, 2.95rem); margin-top: .42em; padding: 0 .02em; }
     nav { display: flex; gap: 22px; margin-inline-start: auto; }
     nav a { text-decoration: none; font-size: .92rem; opacity: .85; }
@@ -581,7 +580,7 @@ function home(t) {
   <div class="hero">
     <div class="hero-media">
       <img class="hero-img" src="assets/hero.jpg" alt="" width="1191" height="1040" fetchpriority="high">
-      <div class="hero-logo" role="img" aria-label="Birds Med Company — BMC"><div class="hl-top"><svg class="emb" viewBox="0 0 48 56" aria-hidden="true"><path d="M24 3 44 10v17c0 13.5-8.6 22.6-20 26C12.6 49.6 4 40.5 4 27V10z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/><text x="24" y="33.5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="12.5" letter-spacing=".3" fill="currentColor">BMC</text></svg><span class="hl-b">BIRDS</span><span class="hl-m">ME<span class="hl-d">D<i>+</i></span></span></div><div class="hl-c"><span>C</span><span>O</span><span>M</span><span>P</span><span>A</span><span>N</span><span>Y</span></div></div>
+      <div class="hero-logo" role="img" aria-label="Birds Med Company — BMC"><div class="hl-top"><svg class="emb" viewBox="0 0 48 56" aria-hidden="true"><path d="M24 3 44 10v17c0 13.5-8.6 22.6-20 26C12.6 49.6 4 40.5 4 27V10z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/><text x="24" y="33.5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="12.5" letter-spacing=".3" fill="currentColor">BMC</text></svg><span class="hl-b">BIRDS</span><span class="hl-m">ME<svg class="hl-d" viewBox="0 0 62 72" aria-hidden="true"><path d="M2 3H27A33 33 0 0 1 27 69H2M18 22V50M2 36H34" fill="none" stroke="currentColor" stroke-width="4"/></svg></span></div><div class="hl-c"><span>C</span><span>O</span><span>M</span><span>P</span><span>A</span><span>N</span><span>Y</span></div></div>
     </div>
     <div class="wrap hero-body">
       <div class="eyebrow">${t.eyebrow}</div>

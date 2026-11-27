@@ -1,7 +1,7 @@
 # Birds Med Company (BMC) — Catalogue 2026
 
 Bilingual (English / Arabic) product site, published with GitHub Pages:
-https://egyone1.github.io/lions-med-catalogue/
+https://birdsmedcompany.com/
 
 - `index.html` — the site. All text (both languages) and product data live in the `UI` and `P` objects in the script at the bottom of the file.
 - `assets/` — product photos, partner logos and the cover image, cropped from the catalogue pages.

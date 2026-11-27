@@ -347,7 +347,7 @@
 <script src="guide-en.js"></script>
 <script src="guide-img.js"></script>
 <script>
-const TEL = '01002334711', TEL_INTL = '201002334711';
+const TEL = '01002334711', TEL_INTL = '201002334711', EMAIL = 'info@birdsmedcompany.com';
 const WA_ICON = document.querySelector('#fab svg').outerHTML;
 
 const UI = {
@@ -378,7 +378,7 @@ const UI = {
     partnersH: 'Manufacturing & distribution partners', partnersP: 'Backed by specialist manufacturing and distribution partners.',
     rangeT: 'Product range', rangeP: 'Anticoccidials, yeast cell wall prebiotics, natural zeolite binders and multi-strain probiotic premixes for poultry.',
     qualT: 'Quality', qualP: 'Every premix is formulated for veterinary use only, with dosage validated per ton of finished feed.',
-    contactH: 'Contact us', tel: 'Tel', waT: 'WhatsApp', addrT: 'Address', addr: 'Mansoura, Gamaa District',
+    contactH: 'Contact us', tel: 'Tel', waT: 'WhatsApp', mailT: 'Email', addrT: 'Address', addr: 'Mansoura, Gamaa District',
     disclaimer: 'General information only. Always follow product labels, local regulations and veterinary advice.',
     vet: 'For veterinary use only', print: 'View print catalogue', back: '← All products',
     admin: 'Dosage & administration', ask: 'Ask about this product', distributed: 'Distributed by Birds Med Company (BMC)',
@@ -411,7 +411,7 @@ const UI = {
     partnersH: 'شركاء التصنيع والتوزيع', partnersP: 'مدعومون بشركاء متخصصين في التصنيع والتوزيع.',
     rangeT: 'مجموعة المنتجات', rangeP: 'مضادات كوكسيديا، بريبيوتيك من جدار خلايا الخميرة، مضادات سموم من الزيوليت الطبيعي، وبريمكسات بروبيوتيك متعددة السلالات للدواجن.',
     qualT: 'الجودة', qualP: 'كل بريمكس مُركَّب للاستعمال البيطري فقط، بجرعة محددة لكل طن من العلف النهائي.',
-    contactH: 'تواصل معنا', tel: 'تليفون', waT: 'واتساب', addrT: 'العنوان', addr: 'المنصورة، حي الجامعة',
+    contactH: 'تواصل معنا', tel: 'تليفون', waT: 'واتساب', mailT: 'البريد الإلكتروني', addrT: 'العنوان', addr: 'المنصورة، حي الجامعة',
     disclaimer: 'معلومات عامة فقط. يجب دائمًا اتباع بيانات العبوة واللوائح المحلية وتعليمات الطبيب البيطري.',
     vet: 'للاستعمال البيطري فقط', print: 'عرض الكتالوج المطبوع', back: 'كل المنتجات →',
     admin: 'الجرعة وطريقة الاستخدام', ask: 'استفسر عن هذا المنتج', distributed: 'توزيع شركة بيردز ميد (BMC)',
@@ -615,6 +615,7 @@ function contact(t) {
     <div class="contact">
       <div class="tile"><div class="eyebrow">${t.tel}</div><a href="tel:+${TEL_INTL}">${TEL}</a></div>
       <div class="tile"><div class="eyebrow">${t.waT}</div><a href="${wa()}" target="_blank" rel="noopener">${TEL}</a></div>
+      <div class="tile"><div class="eyebrow">${t.mailT}</div><a href="mailto:${EMAIL}" style="font-size:1.05rem;word-break:break-all">${EMAIL}</a></div>
       <div class="tile"><div class="eyebrow">${t.addrT}</div><p style="font-size:1.15rem;opacity:1">${t.addr}</p></div>
     </div>
   </div></section>`;

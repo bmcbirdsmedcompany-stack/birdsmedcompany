@@ -56,7 +56,8 @@
     .hl-top .emb { width: .78em; height: .92em; flex: none; margin-right: .06em; }
     .hl-b { font-weight: 800; letter-spacing: .01em; }
     .hl-m { font-weight: 200; letter-spacing: .03em; margin-left: .16em; position: relative; }
-    .hl-m i { font-style: normal; font-weight: 300; color: var(--gold); position: absolute; top: -.18em; right: -.42em; font-size: .5em; }
+    .hl-d { position: relative; display: inline-block; }
+    .hl-d i { font-style: normal; font-weight: 400; color: var(--gold); position: absolute; left: 44%; top: 47%; transform: translate(-50%, -50%); font-size: .46em; line-height: 1; }
     .hl-c { display: flex; justify-content: space-between; font-weight: 300; font-size: clamp(1.05rem, 4.5vw, 2.95rem); margin-top: .42em; padding: 0 .02em; }
     nav { display: flex; gap: 22px; margin-inline-start: auto; }
     nav a { text-decoration: none; font-size: .92rem; opacity: .85; }
@@ -360,6 +361,7 @@
 <script src="guide-img.js"></script>
 <script>
 const TEL = '01002334711', TEL_INTL = '201002334711', EMAIL = 'info@birdsmedcompany.com';
+const PEOPLE = [['Dr. Waleed Abu Ghraiba', 'د/ وليد أبو غربية', '01010026298'], ['Mr. Mohamed Fouda', 'أ/ محمد فودة', '01090417966']];
 const WA_ICON = document.querySelector('#fab svg').outerHTML;
 
 const UI = {
@@ -579,7 +581,7 @@ function home(t) {
   <div class="hero">
     <div class="hero-media">
       <img class="hero-img" src="assets/hero.jpg" alt="" width="1191" height="1040" fetchpriority="high">
-      <div class="hero-logo" role="img" aria-label="Birds Med Company — BMC"><div class="hl-top"><svg class="emb" viewBox="0 0 48 56" aria-hidden="true"><path d="M24 3 44 10v17c0 13.5-8.6 22.6-20 26C12.6 49.6 4 40.5 4 27V10z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/><text x="24" y="33.5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="12.5" letter-spacing=".3" fill="currentColor">BMC</text></svg><span class="hl-b">BIRDS</span><span class="hl-m">MED<i>+</i></span></div><div class="hl-c"><span>C</span><span>O</span><span>M</span><span>P</span><span>A</span><span>N</span><span>Y</span></div></div>
+      <div class="hero-logo" role="img" aria-label="Birds Med Company — BMC"><div class="hl-top"><svg class="emb" viewBox="0 0 48 56" aria-hidden="true"><path d="M24 3 44 10v17c0 13.5-8.6 22.6-20 26C12.6 49.6 4 40.5 4 27V10z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/><text x="24" y="33.5" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="800" font-size="12.5" letter-spacing=".3" fill="currentColor">BMC</text></svg><span class="hl-b">BIRDS</span><span class="hl-m">ME<span class="hl-d">D<i>+</i></span></span></div><div class="hl-c"><span>C</span><span>O</span><span>M</span><span>P</span><span>A</span><span>N</span><span>Y</span></div></div>
     </div>
     <div class="wrap hero-body">
       <div class="eyebrow">${t.eyebrow}</div>
@@ -629,6 +631,9 @@ function contact(t) {
       <div class="tile"><div class="eyebrow">${t.waT}</div><a href="${wa()}" target="_blank" rel="noopener">${TEL}</a></div>
       <div class="tile"><div class="eyebrow">${t.mailT}</div><a href="mailto:${EMAIL}" style="font-size:1.1rem">${EMAIL.replace('@', '@<wbr>')}</a></div>
       <div class="tile"><div class="eyebrow">${t.addrT}</div><p style="font-size:1.15rem;opacity:1">${t.addr}</p></div>
+    </div>
+    <div class="contact" style="margin-top:18px">
+      ${PEOPLE.map(x => `<div class="tile"><div class="eyebrow">${lang === 'ar' ? x[1] : x[0]}</div><a href="tel:+2${x[2]}">${x[2]}</a></div>`).join('')}
     </div>
   </div></section>`;
 }

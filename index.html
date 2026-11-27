@@ -615,7 +615,7 @@ function contact(t) {
     <div class="contact">
       <div class="tile"><div class="eyebrow">${t.tel}</div><a href="tel:+${TEL_INTL}">${TEL}</a></div>
       <div class="tile"><div class="eyebrow">${t.waT}</div><a href="${wa()}" target="_blank" rel="noopener">${TEL}</a></div>
-      <div class="tile"><div class="eyebrow">${t.mailT}</div><a href="mailto:${EMAIL}" style="font-size:1.05rem;word-break:break-all">${EMAIL}</a></div>
+      <div class="tile"><div class="eyebrow">${t.mailT}</div><a href="mailto:${EMAIL}" style="font-size:1.1rem">${EMAIL.replace('@', '@<wbr>')}</a></div>
       <div class="tile"><div class="eyebrow">${t.addrT}</div><p style="font-size:1.15rem;opacity:1">${t.addr}</p></div>
     </div>
   </div></section>`;
